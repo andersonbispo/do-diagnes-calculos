@@ -1,0 +1,19 @@
+parameters: {}
+environment: {}
+packages:
+    - name: exame
+      shared: false
+      environment: {}
+      parameters: {}
+      annotations: {}
+      functions:
+        - name: ecocardiograma
+          binary: false
+          main: ""
+          runtime: python:default
+          web: true
+          webSecure: false
+          parameters: {}
+          environment: {}
+          annotations: {}
+          limits: {}
